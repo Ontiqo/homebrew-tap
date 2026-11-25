@@ -1,10 +1,10 @@
 cask "leafviewer" do
-  version "2.7.0"
-  sha256 "b2255372294c040171dcfd2ad00117de92c47989449a5f46dcfa112b1449366f"
+  version "2.8.0"
+  sha256 "92d06e18f39693ef72c8d879cc08bbf36bcce68e00bb557f192b066b62c9f873"
 
   url "https://download.leafviewer.app/#{version}/leafviewer-#{version}.dmg"
   name "Leaf Viewer"
-  desc "Read-only viewer for more than 2,200 kinds of file"
+  desc "Read-only viewer for more than 2,300 kinds of file"
   homepage "https://leafviewer.app/"
 
   livecheck do
