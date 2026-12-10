@@ -1,8 +1,8 @@
 cask "quidex" do
   version "1.0.0"
-  sha256 "e4064323614d6000793988c842c02a5c5465f4521a2330bb24102351cd38e043"
+  sha256 "ab99293e337f9888d890e6be47f15193a102fae2f9d9727c4b668856319cd8ad"
 
-  url "https://download.quidex.app/#{version}/Quidex_#{version}_universal.dmg"
+  url "https://download.quidex.app/#{version}/quidex-#{version}.dmg"
   name "Quidex"
   desc "Organises files into folders and names by what they are, with local AI models"
   homepage "https://quidex.app/"
