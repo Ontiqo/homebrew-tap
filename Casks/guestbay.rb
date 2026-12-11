@@ -16,10 +16,10 @@ cask "guestbay" do
 
   # Intel Macs need macOS 13 or later; Apple silicon Macs need macOS 15 or later.
   on_arm do
-    depends_on macos: ">= :sequoia"
+    depends_on macos: :sequoia
   end
   on_intel do
-    depends_on macos: ">= :ventura"
+    depends_on macos: :ventura
   end
   # This edition uses the QEMU on the Mac (it finds Homebrew's).
   depends_on formula: "qemu"

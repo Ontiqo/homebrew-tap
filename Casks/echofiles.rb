@@ -9,7 +9,7 @@ cask "echofiles" do
 
   # the app updates itself (Sparkle, the signed appcast on download.echofiles.app)
   auto_updates true
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Echofiles.app"
 end

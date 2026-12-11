@@ -14,7 +14,7 @@ cask "leafviewer" do
     end
   end
 
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "Leaf Viewer.app"
 

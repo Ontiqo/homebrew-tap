@@ -14,11 +14,12 @@ cask "quidex" do
     end
   end
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Quidex.app"
 
   zap trash: [
+    "~/Library/Application Support/com.ontiqo.quidex",
     "~/Library/Application Support/Quidex",
     "~/Library/Caches/com.ontiqo.quidex",
     "~/Library/Preferences/com.ontiqo.quidex.plist",
