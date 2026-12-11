@@ -2,6 +2,14 @@ cask "guestbay" do
   version "1.8.1"
   sha256 "1ebc148d46b3cc61cf4eeadeec5de500c513f23d6ece72b8a30c7893905b2d0c"
 
+  # Intel Macs need macOS 13 or later; Apple silicon Macs need macOS 15 or later.
+  on_arm do
+    depends_on macos: :sequoia
+  end
+  on_intel do
+    depends_on macos: :ventura
+  end
+
   url "https://download.guestbay.app/#{version}/guestbay-#{version}.dmg"
   name "Guestbay"
   desc "Create and run QEMU virtual machines"
@@ -14,13 +22,6 @@ cask "guestbay" do
     end
   end
 
-  # Intel Macs need macOS 13 or later; Apple silicon Macs need macOS 15 or later.
-  on_arm do
-    depends_on macos: :sequoia
-  end
-  on_intel do
-    depends_on macos: :ventura
-  end
   # This edition uses the QEMU on the Mac (it finds Homebrew's).
   depends_on formula: "qemu"
 
