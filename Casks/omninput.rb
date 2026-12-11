@@ -2,9 +2,9 @@ cask "omninput" do
   version "1.7.10"
   sha256 "bdb731bc382b50209ae2bc18fdffde1c330e1ce9aa8be920cdbeb5051145da65"
 
-  url "https://omninput.app/download/omninput-macos.dmg"
+  url "https://download.omninput.app/#{version}/omninput-#{version}.dmg"
   name "Omninput"
-  desc "Software KVM: one keyboard, mouse and monitor across Windows, macOS and Linux"
+  desc "Software KVM: one keyboard, mouse and monitor across several computers"
   homepage "https://omninput.app/"
 
   livecheck do
