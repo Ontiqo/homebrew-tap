@@ -1,6 +1,6 @@
 cask "guestbay" do
-  version "1.8.1"
-  sha256 "1ebc148d46b3cc61cf4eeadeec5de500c513f23d6ece72b8a30c7893905b2d0c"
+  version "1.9.0"
+  sha256 "fc7da33bcd31ece30774e6614c4321eef22d2b6769bc8c5a2abccf748da56560"
 
   # Intel Macs need macOS 13 or later; Apple silicon Macs need macOS 15 or later.
   on_arm do
