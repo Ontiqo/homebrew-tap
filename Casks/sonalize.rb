@@ -1,6 +1,6 @@
 cask "sonalize" do
-  version "1.0.4"
-  sha256 "8bd121ea514bc1ccadcfc2df5c0c2103fa76e2b00c7b6995ca52d47c3728aa1d"
+  version "1.0.5"
+  sha256 "bec385df5ea2bfbeb8d4a62754713cc1bf61d1959e0a5a027dd9b6ae410caa7a"
 
   url "https://download.sonalize.app/release/#{version}/Sonalize_#{version}_universal.dmg"
   name "Sonalize"
