@@ -1,14 +1,8 @@
 cask "guestbay" do
-  version "1.9.0"
-  sha256 "fc7da33bcd31ece30774e6614c4321eef22d2b6769bc8c5a2abccf748da56560"
+  version "1.9.1"
+  sha256 "96e0c1b80a0cee5283e72ba07a7b9744181d43383c27c10d9b9be43948cc464d"
 
-  # Intel Macs need macOS 13 or later; Apple silicon Macs need macOS 15 or later.
-  on_arm do
-    depends_on macos: :sequoia
-  end
-  on_intel do
-    depends_on macos: :ventura
-  end
+  depends_on macos: :ventura
 
   url "https://download.guestbay.app/#{version}/guestbay-#{version}.dmg"
   name "Guestbay"
