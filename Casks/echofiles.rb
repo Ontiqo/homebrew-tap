@@ -1,6 +1,6 @@
 cask "echofiles" do
-  version "1.5.0"
-  sha256 "3de95bdf2c40d4ee7e2a46fdd8962656ffc0a55c612793d0b46546fee6c7bed1"
+  version "1.6.0"
+  sha256 "b056e040a5a8b5dd0d60d7ca0009f5952cad61ae5b426977fd43d52ac33d40e2"
 
   url "https://download.echofiles.app/#{version}/echofiles-#{version}.dmg"
   name "Echofiles"
