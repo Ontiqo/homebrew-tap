@@ -1,6 +1,6 @@
 cask "leafviewer" do
-  version "3.2.0"
-  sha256 "57478ddb4cbe704da4ce83df1dec9cce83d6c984e01b65d09e04f29403ea4ef3"
+  version "3.2.1"
+  sha256 "8ef6e63d08324f255984827597934ebfa415a0c471896adf329c50de1928c34b"
 
   url "https://download.leafviewer.app/#{version}/leafviewer-#{version}.dmg"
   name "Leaf Viewer"
