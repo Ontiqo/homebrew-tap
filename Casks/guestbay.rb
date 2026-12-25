@@ -1,6 +1,6 @@
 cask "guestbay" do
-  version "1.9.1"
-  sha256 "96e0c1b80a0cee5283e72ba07a7b9744181d43383c27c10d9b9be43948cc464d"
+  version "2.0.0"
+  sha256 "131ae744f5f8e8636e0ef1988a5431db7022fd5cf1760ab028c8b302f5d987c7"
 
   depends_on macos: :ventura
 
