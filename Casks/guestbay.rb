@@ -1,10 +1,10 @@
 cask "guestbay" do
   version "2.0.0"
-  sha256 "131ae744f5f8e8636e0ef1988a5431db7022fd5cf1760ab028c8b302f5d987c7"
+  sha256 "d6201e531227412fb85d9488475945e4982eaf0e86c4058563033887f397c857"
 
   depends_on macos: :ventura
 
-  url "https://download.guestbay.app/#{version}/guestbay-#{version}.dmg"
+  url "https://download.guestbay.app/#{version}/guestbay-#{version}-r2.dmg"
   name "Guestbay"
   desc "Create and run QEMU virtual machines"
   homepage "https://guestbay.app/"
