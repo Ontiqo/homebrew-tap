@@ -1,6 +1,6 @@
 cask "sonalize-daw" do
-  version "1.0.7"
-  sha256 "d23c84be964589e15b0b5106aaeaa5c13bef00e6cdb5335bd451efb89ce8a919"
+  version "1.0.9"
+  sha256 "7f7b5f84e5846c1d9354b3eb1c791ecfc51f7a7e0c755847d75012167b1590fc"
 
   url "https://download.sonalize.app/plugin/#{version}/Sonalize-for-DAWs_#{version}_universal.pkg"
   name "Sonalize for DAWs"
