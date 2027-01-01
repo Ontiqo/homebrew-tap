@@ -1,6 +1,6 @@
 cask "quidex" do
-  version "1.1.5"
-  sha256 "36a6ba5b44e7dd398c42020004df2a3155f03b5aa51427876ce1cb7ff9847a40"
+  version "1.2.0"
+  sha256 "24a7da63dc70abc3f9901413dd1e6226dd5b7e9f17dd3f340c2fdf365b339536"
 
   url "https://download.quidex.app/#{version}/quidex-#{version}.dmg"
   name "Quidex"
