@@ -1,10 +1,11 @@
 cask "guestbay" do
-  version "2.0.0"
-  sha256 "d6201e531227412fb85d9488475945e4982eaf0e86c4058563033887f397c857"
+  version "2.0.2"
+  sha256 "212d46c1e1bd2a8c7aa5f2beaaa2f448b88fa65c4487ece474123299c5eca9a5"
 
+  # Intel and Apple silicon Macs with macOS 13 or later (macOS virtual machines need macOS 15 on Apple silicon).
   depends_on macos: :ventura
 
-  url "https://download.guestbay.app/#{version}/guestbay-#{version}-r2.dmg"
+  url "https://download.guestbay.app/#{version}/guestbay-#{version}.dmg"
   name "Guestbay"
   desc "Create and run QEMU virtual machines"
   homepage "https://guestbay.app/"
