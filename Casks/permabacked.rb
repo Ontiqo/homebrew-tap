@@ -1,6 +1,6 @@
 cask "permabacked" do
-  version "1.0.8"
-  sha256 "8d821cfec1580f653c3c6ce31c6e56bae7aae3e349c6148462c912e475a6ea8e"
+  version "1.0.10"
+  sha256 "b481d4d9dd0bf02e59ffa61a4b5ff226c48e91aeb82785f928d378bf2acd9453"
 
   url "https://download.permabacked.app/#{version}/permabacked-#{version}.dmg"
   name "Permabacked"
