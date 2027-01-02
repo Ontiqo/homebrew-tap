@@ -1,6 +1,6 @@
 cask "guestbay" do
-  version "2.0.2"
-  sha256 "212d46c1e1bd2a8c7aa5f2beaaa2f448b88fa65c4487ece474123299c5eca9a5"
+  version "2.0.3"
+  sha256 "eb7cee01986e9315a1b27b3fe77cf23051549abf36f5b7934a49bf894b15f0e5"
 
   # Intel and Apple silicon Macs with macOS 13 or later (macOS virtual machines need macOS 15 on Apple silicon).
   depends_on macos: :ventura
